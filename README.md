@@ -202,15 +202,15 @@ sap-pr-request-management/
 
 The service has been thoroughly tested using multiple tools:
 
-### 1. SAP Gateway Client - Single Record Retrieval
+### 1. SAP Gateway Client - Record Retrieval
 
-**Request**: GET single PR request with XML format
+**Request**: GET PR request with XML format
 ```
-/sap/opu/odata/sap/Z_CDS_PR_REQUEST_CDS/Z_CDS_PR_REQUEST('0000000001')?$format=xml
+/sap/opu/odata/sap/Z_CDS_PR_REQUEST_CDS/?$format=xml
 ```
 
 ![SAP Gateway Client - Single Record](screenshots/gateway-client-single.png)
-*Gateway Client showing successful retrieval of PR request #0000000001 with complete data including Material, Quantity, Status, and Remarks*
+*Gateway Client showing successful retrieval of PR request with complete data including Material, Quantity, Status, and Remarks*
 
 **Response Details**:
 - Status Code: 200 OK
