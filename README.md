@@ -378,9 +378,9 @@ CSE Graduate | SAP ABAP Developer
 **Skills**: SAP S/4HANA | ABAP | CDS Views | OData | SAP Gateway | Eclipse ADT
 
 **Connect**:
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [your-linkedin-profile](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
+- GitHub: [@harshad8782](https://github.com/harshad8782)
+- LinkedIn: https://www.linkedin.com/in/harshad-raurale-9a4b4826b/
+- Email: harshadraurale83@gmail.com | harshadraurale83@gmail.com
 
 ---
 
